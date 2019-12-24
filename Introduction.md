@@ -8,3 +8,7 @@ Here we leave two links at our Github Repository
 
 * Link to [**Laia Martinez Motis**  ](https://github.com/LaiaMartinezMotis) 
 *  Link to [**Alex Morales Garcia** ](https://github.com/AlexMG99) 
+
+
+
+## Individual Work
